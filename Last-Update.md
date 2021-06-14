@@ -1,9 +1,9 @@
 ### Last Update
 https://help.elderscrollsonline.com/app/answers/detail/a_id/4320
 
-2021.06.11 - 15:55 UTC (11:55 EDT)
+2021.06.14 - 14:10 UTC (10:10 EDT)
 
-The issues related to logging in to the European PC/Mac megaserver have been resolved at this time.
+The European PC/Mac megaserver is currently available.
 
 ### MISSING
 - We are currently investigating connection issues some players are having on the North American Xbox One megaserver.
