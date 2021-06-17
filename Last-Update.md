@@ -1,9 +1,9 @@
 ### Last Update
 https://help.elderscrollsonline.com/app/answers/detail/a_id/4320
 
-2021.06.14 - 14:10 UTC (10:10 EDT)
+2021.06.17 - 14:55 UTC (10:55 EDT)
 
-The European PC/Mac megaserver is currently available.
+The ESO store and account system are currently available.
 
 ### MISSING
 
