@@ -1,15 +1,11 @@
 ### Last Update
 https://help.elderscrollsonline.com/app/answers/detail/a_id/4320
 
-2021.06.23 - 8:00 UTC (4:00 EDT)
+2021.06.25 - 9:30 UTC (5:30 EDT)
 
-The North American Xbox megaserver is currently unavailable while we perform maintenance.
+The North American PC/Mac megaserver is currently available.
 
-The European Xbox megaserver is currently unavailable while we perform maintenance.
-
-The North American PlayStation® megaserver is currently unavailable while we perform maintenance.
-
-The European PlayStation® megaserver is currently unavailable while we perform maintenance.
+The European PC/Mac megaserver is currently available.
 
 ### MISSING
 
