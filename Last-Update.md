@@ -2,9 +2,7 @@ https://help.elderscrollsonline.com/app/answers/detail/a_id/4320
 
 ### Last Update
 
-2021.07.12 - 12:15 UTC (8:15 EDT)
-
-The North American PC/Mac megaserver is currently available.
+2021.07.19 - 11:30 UTC (7:30 EDT)
 
 The European PC/Mac megaserver is currently available.
 
