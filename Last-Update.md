@@ -2,11 +2,9 @@ https://help.elderscrollsonline.com/app/answers/detail/a_id/4320
 
 ### Last Update
 
-2021.07.22 - 17:30 UTC (13:30 EDT)
+2021.07.22 - 19:40 UTC (15:40 EDT)
 
-The issues related to logging in to the North American and European PlayStation® megaservers have been resolved at this time.
-
-The PlayStation™ Network service interruption has been resolved.
+The issues related to logging in to the European PC/Mac megaserver have been resolved at this time.
 
 ### MISSING
 
