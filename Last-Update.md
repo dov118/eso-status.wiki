@@ -2,9 +2,9 @@ https://help.elderscrollsonline.com/app/answers/detail/a_id/4320
 
 ### Last Update
 
-2021.07.22 - 19:40 UTC (15:40 EDT)
+2021.07.23 - 15:45 UTC (11:45 EDT)
 
-The issues related to logging in to the European PC/Mac megaserver have been resolved at this time.
+The ESO store and account system are currently available.
 
 ### MISSING
 
