@@ -2,9 +2,9 @@ https://help.elderscrollsonline.com/app/answers/detail/a_id/4320
 
 ### Last Update
 
-2021.08.03 - 21:40 UTC (17:40 EDT)
+2021.08.09 - 14:00 UTC (10:00 EDT)
 
-The North American Xbox megaserver is currently available.
+The PTS is currently unavailable while we perform maintenance.
 
 ### MISSING
 
