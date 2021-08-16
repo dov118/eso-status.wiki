@@ -2,9 +2,9 @@ https://help.elderscrollsonline.com/app/answers/detail/a_id/4320
 
 ### Last Update
 
-2021.08.09 - 14:00 UTC (10:00 EDT)
+2021.08.12 - 14:45 UTC (10:45 EDT)
 
-The PTS is currently unavailable while we perform maintenance.
+The ESO store and account system are currently available.
 
 ### MISSING
 
