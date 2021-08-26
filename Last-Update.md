@@ -2,9 +2,15 @@ https://help.elderscrollsonline.com/app/answers/detail/a_id/4320
 
 ### Last Update
 
-2021.08.12 - 14:45 UTC (10:45 EDT)
+2021.08.25 - 12:00 UTC (8:00 EDT)
 
-The ESO store and account system are currently available.
+The North American Xbox megaserver is currently available.
+
+The European Xbox megaserver is currently available.
+
+The North American PlayStation® megaserver is currently available.
+
+The European PlayStation® megaserver is currently available.
 
 ### MISSING
 
