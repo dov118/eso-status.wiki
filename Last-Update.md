@@ -2,15 +2,9 @@ https://help.elderscrollsonline.com/app/answers/detail/a_id/4320
 
 ### Last Update
 
-2021.08.25 - 12:00 UTC (8:00 EDT)
+2021.09.15 - 20:30 UTC (16:30 EDT)
 
-The North American Xbox megaserver is currently available.
-
-The European Xbox megaserver is currently available.
-
-The North American PlayStation® megaserver is currently available.
-
-The European PlayStation® megaserver is currently available.
+The Xbox Live™ service interruption has been resolved.
 
 ### MISSING
 
