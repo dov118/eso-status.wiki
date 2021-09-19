@@ -16,12 +16,6 @@ The European PlayStation® megaserver is currently available.
 
 ```js
     {
-        index: 36,
-        rawStatus: "We are currently investigating connection issues some players are having on the North American Xbox megaserver.",
-        slugs: ['xbox_na'],
-        status: 'issues'
-    },
-    {
         index: 37,
         rawStatus: "We are currently investigating issues some players are having logging into the European PlayStation® megaserver.",
         slugs: ['ps_eu'],
@@ -31,12 +25,6 @@ The European PlayStation® megaserver is currently available.
         index: 38,
         rawStatus: "The issues related to logging in to the European PlayStation® megaserver have been resolved at this time.",
         slugs: ['ps_eu'],
-        status: 'up'
-    },
-    {
-        index: 39,
-        rawStatus: "The connection issues for the North American Xbox megaserver have been resolved at this time.",
-        slugs: ['xbox_na'],
         status: 'up'
     },
     {
