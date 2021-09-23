@@ -2,9 +2,9 @@ https://help.elderscrollsonline.com/app/answers/detail/a_id/4320
 
 ### Last Update
 
-2021.09.15 - 20:30 UTC (16:30 EDT)
+2021.09.22 - 17:45 UTC (13:45 EDT)
 
-The Xbox Live™ service interruption has been resolved.
+The PTS is currently available.
 
 ### MISSING
 
