@@ -2,7 +2,7 @@ https://help.elderscrollsonline.com/app/answers/detail/a_id/4320
 
 ### Last Update
 
-2021.09.22 - 17:45 UTC (13:45 EDT)
+2021.10.04 - 18:40 UTC (14:40 EDT)
 
 The PTS is currently available.
 
