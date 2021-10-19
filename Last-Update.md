@@ -2,9 +2,15 @@ https://help.elderscrollsonline.com/app/answers/detail/a_id/4320
 
 ### Last Update
 
-2021.10.04 - 18:40 UTC (14:40 EDT)
+2021.10.19 - 15:20 UTC (11:20 EDT)
+
+The North American megaservers are currently available.
+
+The European megaservers are currently available.
 
 The PTS is currently available.
+
+The ESO store and account system are currently available.
 
 ### MISSING
 
